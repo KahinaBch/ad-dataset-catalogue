@@ -2250,5 +2250,96 @@
     "curation_status": "Verified",
     "curated_on": "2026-11-10",
     "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "valiant",
+    "name": "VALIANT",
+    "full_name": "Vascular Health, Frailty and Cognition in Ageing Nigerians Study (VALIANT)",
+    "year": 2022,
+    "data_types": [
+      "Blood",
+      "Proteomics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "restricted",
+    "n_subjects": 1031,
+    "n_note": "1,031 recruited at baseline (Nov 2022–Oct 2023); 967 with plasma biomarkers on both Simoa and NULISA (828 cognitively unimpaired, 106 MCI, 33 dementia). One AAIC 2025 abstract reports 1,036.",
+    "origin": [
+      "Nigeria"
+    ],
+    "doi": "10.1038/s44400-026-00136-1",
+    "url": "https://www.gbhi.org/projects/vascular-health-frailty-and-cognition-ageing-nigerians-study-valiant",
+    "notes": "Community-based cohort of adults ≥50 in Yemetu, Ibadan North LGA, Oyo State (urban SW Nigeria); multistage cluster sampling from the ARISES frame. Consensus diagnosis by neurologists (NIA-AA, Petersen, DSM-IV) after IDEA, MoCA and CSI-D screening. Life's Simple 7 cardiovascular health, fasting glucose and lipids, Clinical Frailty Scale, hand grip, diet, physical activity, social network. Plasma p-tau217, NfL, GFAP, Aβ42/40 on Simoa and NULISA CNS panel (>120 proteins); APOE ε4 inferred from apoE4/apoE proteotype (no genotyping). No MRI reported. Baseline paper: Akinyemi 2025, doi:10.1002/alz.70669; proteomics: Pola 2026, doi:10.1038/s41467-026-74971-4.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No public portal. Pseudonymised participant-level data on request to the corresponding author (Rufus O. Akinyemi, University of Ibadan), subject to ethical approvals, participant consent and local data-protection rules.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≥50",
+    "mean_age_baseline": 64.5,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Indigenous Nigerian Africans; 98% Yoruba. Single-population cohort, highly underrepresented in AD research.",
+    "percent_women": 72.8,
+    "percent_women_source": "Baseline: 746 women / 1,025 with sex recorded (Akinyemi et al. 2025) — https://doi.org/10.1002/alz.70669. Biomarker subset: 707/967 = 73.1% (npj Dementia 2026 Table 1; calculated).",
+    "womens_health": "unknown",
+    "curation_status": "Verified",
+    "curated_on": "2026-12-07",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "epidemca",
+    "name": "EPIDEMCA",
+    "full_name": "Epidemiology of Dementia in Central Africa (EPIDEMCA) and its Congo follow-up (EPIDEMCA-FU)",
+    "year": 2011,
+    "data_types": [
+      "Clinical",
+      "Cognitive",
+      "Lifestyle",
+      "Blood",
+      "Genetics"
+    ],
+    "access": "restricted",
+    "n_subjects": 2002,
+    "n_note": "2,002 interviewed at baseline (Nola 473, Bangui 500, Gamboma 529, Brazzaville 500); 1,662 with blood samples; 1,029 Congolese participants followed annually 2012–2015 (EPIDEMCA-FU).",
+    "origin": [
+      "Congo",
+      "Democratic Republic of Congo",
+      "Central African Republic"
+    ],
+    "doi": "10.1186/2193-1801-3-338",
+    "url": "https://www.maelstrom-research.org/study/epidemca",
+    "notes": "Two-phase population-based survey in 2 rural + 2 urban sites (Nola and Bangui, CAR; Gamboma and Brazzaville, Republic of Congo). CSI-D screening (COGSCORE ≤24.5 → neurologist assessment); DSM-IV dementia, NINCDS-ADRDA AD, Petersen MCI, 10/66 algorithm; GMS-AGECAT, CERAD 10-word list, FCSRT, CDR, NPI. Vascular (ABI), nutrition, frailty, lifestyle. Crude DSM-IV dementia prevalence 8.5% Nola, 6.4% Bangui, 5.7% Gamboma, 6.6% Brazzaville. EPIDEMCA-FU (Congo): of 1,029 at baseline, 791 (76.87%) normal cognition, 56 (5.44%) MCI, 63 (6.12%) dementia; 910 with complete diagnosis (Samba 2016, doi:10.1093/ageing/afw097).",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No online portal. Protocol states external investigators may apply for database access (opened from 01/07/2015) via the programme contacts: Pr Pierre-Marie Preux (preux@unilim.fr) and Dr Maëlenn Guerchet (maelenn.guerchet@unilim.fr), Université de Limoges. Biobank held at the University of Limoges. Maelstrom catalogue leaves access conditions unspecified.",
+    "design": "both",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65 (observed 65–99)",
+    "mean_age_baseline": 73.3,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Central African populations (CAR and Republic of Congo), rural and urban; no ethnic breakdown published. Highly underrepresented in AD research.",
+    "percent_women": 61.3,
+    "percent_women_source": "Global sex ratio M/F 0.63 among 2,002 baseline participants → 1/1.63 (calculated) — Guerchet et al. 2014, https://doi.org/10.1186/2193-1801-3-338",
+    "womens_health": "Birth and reproductive history listed among collected domains (Maelstrom catalogue); content not detailed; no menopause data reported.",
+    "curation_status": "Verified",
+    "curated_on": "2026-12-07",
+    "curated_by": "Kahina Baouche"
   }
 ]
