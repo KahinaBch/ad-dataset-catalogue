@@ -386,7 +386,7 @@
       "late life"
     ],
     "age_range_at_entry": "55-90",
-    "mean_age_baseline": 75,
+    "mean_age_baseline": 75.0,
     "access_difficulty": "easy",
     "ethnic_diversity": "Low",
     "ethnic_diversity_note": "ADNI1 was 93% White, 5% Black, 2% Asian, 3% Hispanic. ADNI4 aims for 50–60% of new participants from under-studied populations",
@@ -1376,7 +1376,7 @@
       "late life"
     ],
     "age_range_at_entry": "65–102 (age at death)",
-    "mean_age_baseline": 88,
+    "mean_age_baseline": 88.0,
     "access_difficulty": "easy",
     "ethnic_diversity": "Low",
     "ethnic_diversity_note": "No details",
@@ -1883,7 +1883,7 @@
       "late life"
     ],
     "age_range_at_entry": "18-90",
-    "mean_age_baseline": 60,
+    "mean_age_baseline": 60.0,
     "access_difficulty": "easy",
     "ethnic_diversity": "Medium",
     "ethnic_diversity_note": ">50% participants from underrepresented minorities; explicitly designed for diversity",
@@ -1926,7 +1926,7 @@
       "late life"
     ],
     "age_range_at_entry": "≥65",
-    "mean_age_baseline": 73,
+    "mean_age_baseline": 73.0,
     "access_difficulty": "hard",
     "ethnic_diversity": "High",
     "ethnic_diversity_note": "Vietnamese American immigrants — a critically underrepresented Asian-American subgroup",
@@ -2340,6 +2340,1002 @@
     "womens_health": "Birth and reproductive history listed among collected domains (Maelstrom catalogue); content not detailed; no menopause data reported.",
     "curation_status": "Verified",
     "curated_on": "2026-12-07",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "adcp",
+    "name": "ADCP",
+    "full_name": "Alzheimer's Disease Connectome Project",
+    "year": 2016,
+    "data_types": [
+      "MRI",
+      "PET",
+      "CSF",
+      "Blood",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 198,
+    "n_note": "198 at first data collection (Atlas); 300 planned (HCP page); 150 scanned at the UW site (UW Radiology); NDA collection lists 600 / 428 without labels (likely planned / enrolled).",
+    "origin": [
+      "USA"
+    ],
+    "doi": "",
+    "url": "https://www.humanconnectome.org/study/alzheimers-disease-connectome-project",
+    "notes": "HCP Connectomes Related to Human Disease study at the Medical College of Wisconsin (PI Shi-Jiang Li) and UW–Madison (PI Barbara Bendlin); NIH UF1 AG051216. Cognitively unimpaired, MCI and AD dementia, aged 55+. HCP-style 3T structural, resting and task fMRI, and diffusion MRI; subset with tau ([18F]AV1451) and amyloid ([11C]PiB) PET; ~70% with lumbar puncture (CSF p-tau, Aβ42); blood for all (stored at RUCDR); HCP cognitive battery plus AD-specific tests; NDA lists MoCA, CDR, GDS, NPI, NIH Toolbox. No cohort profile paper found. Separate from HCP-Aging/AABC.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": "https://redcap.medicine.wisc.edu/surveys/?s=N7N4HWCR8JNL8DNT",
+    "datasheet_link": null,
+    "access_requirements": "Request through the Bendlin lab REDCap data request form (UW–Madison); acquisition questions to adluru@medicine.wisc.edu or vee.nair@wisc.edu. Conditions and turnaround not published. Atlas: contact study team, no fees. Planned HCP/NDA release not yet available: HCP data use terms 'To be determined', no releases listed; NDA collection 2934 shows 0 subjects shared.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "55–90",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "Atlas describes the sample as including White, Black/African American and Hispanic participants but gives no breakdown; no published demographics found.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "Verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "bundang-vci",
+    "name": "Bundang VCI",
+    "full_name": "Bundang Vascular Cognitive Impairment cohort",
+    "year": 2007,
+    "data_types": [
+      "MRI",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 3654,
+    "n_note": "3,654 at first data collection; consecutive acute ischaemic stroke admissions, recruitment ongoing.",
+    "origin": [
+      "South Korea"
+    ],
+    "doi": "10.1161/STROKEAHA.113.004156",
+    "url": "https://cheba.unsw.edu.au/consortia/strokog/studies/bundang-vci-cohort",
+    "notes": "Hospital-based stroke registry cohort at Seoul National University Bundang Hospital. Baseline at acute ischaemic stroke admission; follow-up ~3 months after onset, then annually. MRI (incl. DTI, MRA), neuropsychological testing, linked healthcare data. No published cohort profile found; mean age and % women not reported.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No portal. Data shared on reasonable request to the PI, Dr Hee-Joon Bae (Seoul National University Bundang Hospital). Cohort contributes to the STROKOG and Meta VCI Map consortia.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "early adulthood",
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "19–100",
+    "mean_age_baseline": null,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Korean hospital population; no ethnicity breakdown published.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "clas",
+    "name": "CLAS",
+    "full_name": "Chinese Longitudinal Aging Study (China Longitudinal Ageing Study)",
+    "year": 2011,
+    "data_types": [
+      "MRI",
+      "Blood",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 3514,
+    "n_note": "3,514 at baseline (2011) from 20 communities (18 urban, 2 rural) in 8 provinces; follow-ups 2012 (with MRI) and 2018. Shanghai sample n=1,068 (Xiao 2016).",
+    "origin": [
+      "China"
+    ],
+    "doi": "10.3109/09638237.2015.1124385",
+    "url": "https://www.maelstrom-research.org/study/clas",
+    "notes": "Census-based random sample of adults ≥60 across eastern, central and western China (Beijing, Shanghai, Zhejiang, Shanxi, Liaoning, Jiangxi, Guangdong, Anhui). MMSE, MoCA, NTB, CDR, NPI, GDS, HAMD/HAMA; blood biochemistry incl. apolipoproteins; MRI at 2012 follow-up. Shanghai sample: MCI 25%, AD 4.7%, VaD 2.5% (Xiao 2016).",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No portal; contact the study team: Prof Xiao Shifu (xiaoshifu@msn.com) or Wang Tao (wtshhwy@163.com), Department of Geriatric Psychiatry, Shanghai Mental Health Center, Shanghai Jiao Tong University. No access terms published.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥60",
+    "mean_age_baseline": 72.8,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Chinese, multi-province; ethnicity breakdown not reported.",
+    "percent_women": 57.8,
+    "percent_women_source": "Shanghai sample: 42.2% male of 1,068 (Xiao et al. 2016; calculated 100−42.2) — https://doi.org/10.3109/09638237.2015.1124385",
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "clhls-hf",
+    "name": "CLHLS-HF",
+    "full_name": "Chinese Longitudinal Healthy Longevity and Happy Family Study (formerly CLHLS)",
+    "year": 1998,
+    "data_types": [
+      "Cognitive",
+      "Clinical",
+      "Lifestyle",
+      "Blood",
+      "Genetics"
+    ],
+    "access": "open",
+    "n_subjects": 8959,
+    "n_note": "8,959 at 1998 baseline (oldest-old ≥80); ~113,000 interviews across 8 waves 1998–2018 (23 provinces); ninth wave from 2021 (27 provinces).",
+    "origin": [
+      "China"
+    ],
+    "doi": "10.1080/17538963.2013.764677",
+    "url": "https://cpha.duke.edu/research/chinese-longitudinal-healthy-longevity-and-happy-family-study",
+    "notes": "Open cohort of the oldest-old (centenarians, nonagenarians, octogenarians) with comparison groups aged 65–79 and adults 35–64 added in later waves. MMSE in all waves; CES-D and PANAS from 2018; mortality linkage; DNA samples ~25,000. Waves 1998, 2000, 2002, 2005, 2008–09, 2011–12, 2014, 2017–18, 2021.",
+    "access_level": "Open",
+    "data_request_link": "https://opendata.pku.edu.cn/dataverse/CHADS",
+    "datasheet_link": "https://www.icpsr.umich.edu/web/NACDA/series/487/variables",
+    "access_requirements": "Sign the CLHLS-HF Data Use Agreement, then free download from Peking University Open Research Data (CHADS dataverse) or NACDA/ICPSR (series 487); free account required. Access route for DNA/genetic data not stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≥80 at baseline (later waves add 65–79 and 35–64)",
+    "mean_age_baseline": null,
+    "access_difficulty": "easy",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Chinese, nationwide (23–27 provinces); ethnicity breakdown not reviewed.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "dian",
+    "name": "DIAN",
+    "full_name": "Dominantly Inherited Alzheimer Network Observational Study (DIAN Obs)",
+    "year": 2009,
+    "data_types": [
+      "MRI",
+      "PET",
+      "CSF",
+      "Blood",
+      "Genetics",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 249,
+    "n_note": "Initial cohort 249 (153 mutation carriers, 96 non-carriers) from 197 families, enrolled Jan 2009–Jun 2012 (Storandt 2014); Atlas lists 255 at first data collection and a target of 850; recruitment ongoing.",
+    "origin": [
+      "USA",
+      "UK",
+      "Australia",
+      "Canada",
+      "Argentina",
+      "Colombia"
+    ],
+    "doi": "10.1037/neu0000030",
+    "url": "https://dian.wustl.edu/our-research/observational-study/",
+    "notes": "International study of families with autosomal-dominant AD mutations (PSEN1, PSEN2, APP), led by Washington University in St. Louis. Carriers and non-carrier siblings; clinical (CDR), 2-hour cognitive battery, MRI, amyloid PET, CSF, blood/DNA. Annual in-person visits for symptomatic participants and those within 5 years of estimated onset; remote visits otherwise. Network paper: Morris 2012, doi:10.4155/cli.12.93.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": "https://dian.wustl.edu/dian-observational-data-request-form/",
+    "datasheet_link": "https://dian.wustl.edu/our-research/for-investigators/dian-observational-study-investigator-resources/data-and-biospecimens-available-for-request/",
+    "access_requirements": "Online request with proposal (aims, analysis plan), NIH-style biosketch and IRB approval/exemption. Reviewed by the relevant Core Leaders and PI (Steering Committee if no consensus); data requests 30–60 days, biospecimens reviewed twice yearly (15 Feb / 15 Aug). Signed data use + acknowledgment agreements; images released post-processed via the DIAN Central Archive; no third-party sharing; recipient pays sharing costs; DIAN publication policy applies.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "early adulthood",
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≥18 (initial cohort 19–60)",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "Ethnicity collected by self-report but not reported in the initial-cohort paper; international sites.",
+    "percent_women": 59.1,
+    "percent_women_source": "Initial cohort n=249: % female by group 59/60/60/56/50 weighted by group n 96/89/40/18/6 (Storandt 2014 Table 1; calculated) — https://doi.org/10.1037/neu0000030",
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "elsa",
+    "name": "ELSA",
+    "full_name": "English Longitudinal Study of Ageing",
+    "year": 2002,
+    "data_types": [
+      "Blood",
+      "Genetics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "open",
+    "n_subjects": 12099,
+    "n_note": "Wave 1 (2002–03): 12,099 interviewed incl. 11,391 core members aged ≥50; refreshment samples at waves 3, 4, 6, 7, 9, 10, 11; biennial waves, data for waves 1–11.",
+    "origin": [
+      "UK"
+    ],
+    "doi": "10.1093/ije/dys168",
+    "url": "https://www.elsa-project.ac.uk/",
+    "notes": "Nationally representative panel of adults ≥50 in private households in England (sister study of HRS). Interviews, self-completion, cognitive tests and walking speed every 2 years; nurse visits every ~4 years with biomarkers and fasting blood; DNA; linkage to health, mortality and benefit records. No neuroimaging.",
+    "access_level": "Open",
+    "data_request_link": "https://beta.ukdataservice.ac.uk/datacatalogue/series/series?id=200011",
+    "datasheet_link": "https://www.elsa-project.ac.uk/the-data-we-collect",
+    "access_requirements": "Waves 0–11 via the UK Data Service: End User Licence data after UKDS registration (UK federation login or UKDS username for non-UK users). Special Licence / Secure Access data have extra conditions (contact elsa@ucl.ac.uk before grant applications). Genetic data via separate routes (https://www.elsa-project.ac.uk/genetics); linked NHS data only via UK LLC (https://ukllc.ac.uk/apply). Atlas: fees for some data.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≥50 (core 50–100)",
+    "mean_age_baseline": 65.0,
+    "access_difficulty": "easy",
+    "ethnic_diversity": "Low",
+    "ethnic_diversity_note": "'Very few ethnic minority participants' (Steptoe 2013); no breakdown given.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "genfi",
+    "name": "GENFI",
+    "full_name": "Genetic Frontotemporal Dementia Initiative",
+    "year": 2012,
+    "data_types": [
+      "MRI",
+      "Blood",
+      "CSF",
+      "Genetics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 515,
+    "n_note": "GENFI1 (2012–13): 220 (118 carriers: MAPT 26, GRN 58, C9orf72 34; 102 non-carriers); GENFI2 (2015–2021) baseline 515 (DPUK); Atlas lists 365 at first collection. GENFI3 underway.",
+    "origin": [
+      "UK",
+      "Netherlands",
+      "Belgium",
+      "France",
+      "Spain",
+      "Portugal",
+      "Italy",
+      "Germany",
+      "Switzerland",
+      "Sweden",
+      "Denmark",
+      "Finland",
+      "Serbia",
+      "Turkey",
+      "Canada"
+    ],
+    "doi": "10.1016/S1474-4422(14)70324-2",
+    "url": "https://www.genfi.org/",
+    "notes": "Multicentre cohort of symptomatic and at-risk members of families with GRN, MAPT or C9orf72 mutations, coordinated by Jonathan Rohrer (UCL). Standardised clinical assessment, FTLD-CDR, CBI-R, neuropsychology, 3T/1.5T MRI; blood and CSF (subgroup). Atlas key abstract: doi:10.1002/alz.063252.",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://portal.dementiasplatform.uk/Apply",
+    "datasheet_link": "https://data.dpuk.ukserp.ac.uk/cohortdirectory/Item?fingerPrintID=GENFI",
+    "access_requirements": "Online application through the Dementias Platform UK (DPUK) Data Portal; no fees (Atlas). Study enquiries: genfi@ucl.ac.uk. GENFI-specific access terms not published on the DPUK entry.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "early adulthood",
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≥18",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "European and Canadian sites; ethnicity not reported.",
+    "percent_women": 46.8,
+    "percent_women_source": "GENFI1: 103 female / 220 (42/102 non-carriers, 61/118 carriers; Rohrer 2015 Table; calculated) — https://doi.org/10.1016/S1474-4422(14)70324-2",
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "gusto",
+    "name": "GUSTO",
+    "full_name": "Growing Up in Singapore Towards healthy Outcomes",
+    "year": 2009,
+    "data_types": [
+      "MRI",
+      "Blood",
+      "Genetics",
+      "Epigenomics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "restricted",
+    "n_subjects": 1450,
+    "n_note": "1,450 pregnant women recruited at 7–11 weeks (Jun 2009–Oct 2010); 1,209 deliveries; Atlas baseline: 1,176 children, 1,247 mothers, 911 fathers. Attrition 25.2% (Data Vault).",
+    "origin": [
+      "Singapore"
+    ],
+    "doi": "10.1093/ije/dyt125",
+    "url": "https://www.gusto.sg/",
+    "notes": "Mother–offspring birth cohort (with fathers) at NUS/KK Women's and Children's Hospital and NUH. Chinese, Malay or Indian parents (mixed-ethnicity parents excluded). Child neuroimaging (MRI, DTI, fMRI) and EEG, cognitive and mental-health measures; maternal and child biospecimens, epigenetics (umbilical cord DNA), microbiome; healthcare and environmental linkage.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": "https://www.gusto.sg/request-to-collaborate/",
+    "datasheet_link": "https://gustodatavault.sg/catalogue/?collection=gusto",
+    "access_requirements": "Two steps: submit a Request to Collaborate form; after agreement with GUSTO investigators, apply through the GUSTO and S-PRESTO Form Application System (Data Vault: https://gustodatavault.sg/request-for-data). Fees not stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "childhood",
+      "early adulthood",
+      "midlife"
+    ],
+    "age_range_at_entry": "Children at birth; mothers 18–46",
+    "mean_age_baseline": null,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "56.0% Chinese, 18.5% Malay, 25.4% Indian, 0.1% other (Data Vault).",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "Pregnancy cohort: mothers recruited in early pregnancy (incl. 96 IVF pregnancies); maternal antenatal data and biospecimens (details not reviewed).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "lewypro",
+    "name": "LewyPro",
+    "full_name": "Identifying Predictors of dementia with Lewy bodies in People with Mild Cognitive Impairment",
+    "year": 2005,
+    "data_types": [
+      "Blood",
+      "CSF",
+      "Genetics",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 265,
+    "n_note": "265 at start (Atlas/JPND); MCI with and without prodromal DLB features, followed annually; ended 2016, many participants continued in the SUPErB study.",
+    "origin": [
+      "UK"
+    ],
+    "doi": "10.1017/s0033291717003956",
+    "url": "https://neurodegenerationresearch.eu/cohort/identifying-predictors-of-dementia-with-lewy-bodies-in-people-with-mild-cognitive-impairment/",
+    "notes": "Newcastle University cohort of people ≥60 with MCI, characterising prodromal DLB (MCI-LB) vs MCI-AD. Annual clinical and cognitive review by an expert panel; FP-CIT SPECT (DaTSCAN) at baseline; blood, CSF, gene screening. Not neuroimaging-MRI focused. Atlas wrongly describes recruitment in western Norway.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No portal or published access policy; contact the study team (Newcastle University, PI Prof Alan Thomas). Atlas: contact study team.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": ">60",
+    "mean_age_baseline": null,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "Not reported.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "ideal",
+    "name": "IDEAL",
+    "full_name": "Improving the Experience of Dementia and Enhancing Active Life",
+    "year": 2014,
+    "data_types": [
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "open",
+    "n_subjects": 1537,
+    "n_note": "IDEAL-1 (2014–2019): 1,537 people with mild-to-moderate dementia and 1,277 carers, 3 yearly assessments; IDEAL-2 (2018–2023) added 204 people with dementia and 175 carers.",
+    "origin": [
+      "UK"
+    ],
+    "doi": "10.1186/s12955-014-0164-6",
+    "url": "https://idealproject.org.uk/",
+    "notes": "Community-dwelling people with any dementia subtype (MMSE ≥15) and their carers, recruited via NHS sites; oversampling of PDD, FTD and early-onset dementia. Living-well outcomes (QoL, well-being, life satisfaction), brief cognitive tests, qualitative sub-study. No imaging or biosamples.",
+    "access_level": "Open",
+    "data_request_link": "https://dx.doi.org/10.5255/UKDA-SN-854293",
+    "datasheet_link": "https://reshare.ukdataservice.ac.uk/854293/7/854293_T1to3_User_guide.pdf",
+    "access_requirements": "Deposited with the UK Data Service (SN 854293); download after creating a UKDS account; no fees (Atlas).",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "No age limit (dementia diagnosis, MMSE ≥15)",
+    "mean_age_baseline": null,
+    "access_difficulty": "easy",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "Not reported.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "mmap",
+    "name": "MMAP",
+    "full_name": "Marikina Memory and Aging Project",
+    "year": 2011,
+    "data_types": [
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 1367,
+    "n_note": "1,367 at baseline (Mar 2011–Feb 2012); 1,222 dementia-free eligible for follow-up, 794 followed (Jul 2015–Dec 2016), 748 analysed; further waves planned every 5 years.",
+    "origin": [
+      "Philippines"
+    ],
+    "doi": "10.3389/fpubh.2021.628700",
+    "url": "https://www.maelstrom-research.org/study/mmap",
+    "notes": "Population-based sample from the Marikina City Senior Citizen Registry (Metro Manila). Nurse health history; MoCA-P, GDS, NPI-Q, DAD, AD-8; neurologist/geriatrician exam, CDR, Hachinski; consensus DSM-IV-TR dementia, NINCDS-ADRDA AD, CIND by CDR 0.5.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No portal. Raw data available from the authors on request 'without undue reservation' (St. Luke's Medical Center, Institute for Dementia Care Asia). Atlas: contact study team.",
+    "design": "longitudinal",
+    "data_level": [
+      "raw"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥60",
+    "mean_age_baseline": 69.2,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Filipino urban community sample; ethnicity breakdown not reported.",
+    "percent_women": 70.5,
+    "percent_women_source": "70.5% at baseline (Atlas); 73.3% of the analysed sample n=748 (Dominguez 2021) — https://atlaslongitudinaldatasets.ac.uk/datasets/mmap ; https://doi.org/10.3389/fpubh.2021.628700",
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "nimrod",
+    "name": "NIMROD",
+    "full_name": "Neuroimaging of Inflammation in MemoRy and Other Disorders",
+    "year": 2013,
+    "data_types": [
+      "MRI",
+      "PET",
+      "Blood",
+      "CSF",
+      "Genetics",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "partial",
+    "n_subjects": 145,
+    "n_note": "145 incl. 27 withdrawn: 13 controls, 12 AV-1451 controls, 22 MCI, 19 AD, 18 DLB, 19 PSP, 6 FTD, 6 late-life depression, 2 VaD, 1 unconfirmed (DPUK).",
+    "origin": [
+      "UK"
+    ],
+    "doi": "10.1136/bmjopen-2016-013187",
+    "url": "https://healthdatagateway.org/en/dataset/1145",
+    "notes": "University of Cambridge PET-MR study of neuroinflammation across dementias. TSPO PET ([11C]PK11195), amyloid ([11C]PiB) and tau ([18F]AV-1451) PET by diagnostic group; 3T Siemens MRI (T1, T2, FLAIR, DTI, ASL, SWI, rs-fMRI); ~80 mL blood incl. flow cytometry subgroup; optional CSF; annual neuropsychology up to 3 years.",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://data.dpuk.ukserp.ac.uk/Apply",
+    "datasheet_link": "https://healthdatagateway.org/en/dataset/1145",
+    "access_requirements": "Online application via the Dementias Platform UK (DPUK) Data Portal; no fees (Atlas). Dataset DOI 10.48532/034000.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": ">50",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "unknown",
+    "ethnic_diversity_note": "Not reported.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "smc-amyloid-pet",
+    "name": "SMC Amyloid PET",
+    "full_name": "Samsung Medical Center Amyloid PET Cohort",
+    "year": 2016,
+    "data_types": [
+      "MRI",
+      "PET",
+      "Blood",
+      "Genetics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 120,
+    "n_note": "120 at baseline and 1 follow-up (DPUK); cognitively normal community participants plus SMC clinic MCI and AD patients; not recruiting.",
+    "origin": [
+      "South Korea"
+    ],
+    "doi": "10.48532/044000",
+    "url": "https://data.dpuk.ukserp.ac.uk/cohortdirectory/Item?fingerPrintID=SMC%20Amyloid%20PET",
+    "notes": "Samsung Medical Center (Seoul) amyloid PET cohort, PI Sang Won Seo. K-MMSE, CDR, GDS; amyloid PET; blood tests; APOE genotype at follow-up; family history, lifestyle. Followed >5 years (Atlas). Atlas key paper (Jang 2021) uses a larger SMC memory-clinic sample (n=580, florbetaben/flutemetamol PET).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://portal.dementiasplatform.uk/Apply",
+    "datasheet_link": "https://data.dpuk.ukserp.ac.uk/cohortdirectory/Item?fingerPrintID=SMC%20Amyloid%20PET",
+    "access_requirements": "Online application via the DPUK Data Portal; access provided within 90 days of approval; no fees (Atlas). Dataset DOI 10.48532/044000.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": null,
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Korean; ethnicity breakdown not reported.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "sas",
+    "name": "SAS",
+    "full_name": "Shanghai Aging Study",
+    "year": 2010,
+    "data_types": [
+      "Blood",
+      "Genetics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "restricted",
+    "n_subjects": 3141,
+    "n_note": "3,141 aged ≥60 at baseline (Jan 2010–Sep 2011); dementia-free participants followed twice in 2014–2016; 156 (5.0%) dementia at baseline.",
+    "origin": [
+      "China"
+    ],
+    "doi": "10.1159/000366163",
+    "url": "https://www.maelstrom-research.org/study/sas",
+    "notes": "Prospective community-based cohort in urban Shanghai (Huashan Hospital, Fudan University). Physical and neurological exam, lifestyle questionnaires, neuropsychological battery; consensus diagnosis of dementia and MCI; APOE ε4 allele frequency 9.4%.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "No portal. Data from the corresponding author on reasonable request with permission of Huashan Hospital (Fudan University); no biosample access (Atlas).",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥60",
+    "mean_age_baseline": 72.3,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Urban Shanghai Chinese community; ethnicity breakdown not reported.",
+    "percent_women": 54.2,
+    "percent_women_source": "1,438 men / 3,141 (45.8%), so 54.2% women (Ding 2014 abstract; calculated) — https://doi.org/10.1159/000366163",
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "shanghai-mci",
+    "name": "Shanghai MCI Cohort",
+    "full_name": "Shanghai Cohort Study on Mild Cognitive Impairment",
+    "year": 2012,
+    "data_types": [
+      "MRI",
+      "Cognitive",
+      "Clinical"
+    ],
+    "access": "restricted",
+    "n_subjects": 400,
+    "n_note": "400 recruited 2012–2014; follow-up every 12 months with phone calls at months 6 and 18; study ended March 2017.",
+    "origin": [
+      "China"
+    ],
+    "doi": "10.4172/2161-0460.1000224",
+    "url": "https://clinicaltrials.gov/study/NCT01552265",
+    "notes": "Clinical MCI cohort at Fudan University (Shanghai); primary endpoint time from MCI diagnosis to conversion to probable AD. Neuropsychology, neurological examination, MRI; biological samples listed as keyword only. Registered NCT01552265.",
+    "access_level": "Application-based (Extensive)",
+    "data_request_link": null,
+    "datasheet_link": null,
+    "access_requirements": "Atlas: not accessible (no data access or legacy dataset; no data-sharing policy found). Contact via the Fudan University study team only.",
+    "design": "longitudinal",
+    "data_level": [
+      "unknown"
+    ],
+    "life_stage": [
+      "midlife",
+      "late life"
+    ],
+    "age_range_at_entry": "≤90 (minimum not stated)",
+    "mean_age_baseline": null,
+    "access_difficulty": "hard",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Chinese clinical sample; ethnicity not reported.",
+    "percent_women": null,
+    "percent_women_source": null,
+    "womens_health": "unknown",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-cuba",
+    "name": "10/66 Cuba",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Cuba",
+    "year": 2003,
+    "data_types": [
+      "Blood",
+      "Genetics",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 2944,
+    "n_note": "2,944 at baseline 2003–05 (MEDICC 2017; the IJE profile analyses 2,813); 2,010 re-assessed 2007–11; third wave 2016–18; 2,355 (80.4%) gave blood.",
+    "origin": [
+      "Cuba"
+    ],
+    "doi": "10.37757/MR2017.V19.N1.6",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Havana and Matanzas provinces (urban). Fasting blood: full blood count, glucose, lipids, kidney/liver function, APOE ε4 genotype (MEDICC 2017).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Cuban older adults; ethnicity not reported.",
+    "percent_women": 65.3,
+    "percent_women_source": "1,836 / 2,813 women (Prina 2017, Table 1) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-dominican-republic",
+    "name": "10/66 Dominican Republic",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Dominican Republic",
+    "year": 2004,
+    "data_types": [
+      "Blood",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 2011,
+    "n_note": "2,011 at baseline 2004–05 (Santo Domingo, urban); follow-ups 2009–10 and 2015–16; 1,483 (73.8%) gave blood.",
+    "origin": [
+      "Dominican Republic"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Santo Domingo (urban). Fasting blood with haematology/biochemistry; APOE genotyping in some centres (profile does not list which).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Dominican older adults; ethnicity not reported.",
+    "percent_women": 66,
+    "percent_women_source": "1,325 / 2,011 women, 66.0% (Prina 2017, Table 1) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-india",
+    "name": "10/66 India",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - India",
+    "year": 2004,
+    "data_types": [
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 1005,
+    "n_note": "1,005 at baseline 2004–06 in five south Chennai catchment areas (72% response; Prina 2017 and Jotheeswaran 2010); Atlas lists 2,004. Mortality follow-up 2007–08 (vital status for 748); no incidence wave.",
+    "origin": [
+      "India"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Urban Chennai (Kandhanchavadi, Perungudi, Thoraipakkam, Palavakkam, Kottivakkam). No blood samples. Mortality paper: Jotheeswaran 2010, doi:10.1186/1471-2458-10-366.",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "South Indian (Chennai) older adults; ethnicity/caste not reported.",
+    "percent_women": 56.8,
+    "percent_women_source": "571 / 1,005 women (Prina 2017 Table 1 prints 57.7%; calculated 56.8%) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-mexico",
+    "name": "10/66 Mexico",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Mexico",
+    "year": 2005,
+    "data_types": [
+      "Blood",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 2003,
+    "n_note": "2,003 at baseline 2005–06: urban Mexico City 1,003 and rural Morelos 1,000; follow-ups 2009–10 and 2015–16; blood from 822 urban and 895 rural participants.",
+    "origin": [
+      "Mexico"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Urban Mexico City and rural Morelos State. Fasting blood with haematology/biochemistry; APOE genotyping in some centres (profile does not list which).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Mexican older adults, urban and rural; ethnicity not reported.",
+    "percent_women": 63.3,
+    "percent_women_source": "(666 + 602) / 2,003 women (Prina 2017 Table 1; calculated) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-peru",
+    "name": "10/66 Peru",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Peru",
+    "year": 2005,
+    "data_types": [
+      "Blood",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 1933,
+    "n_note": "1,933 at baseline 2005–06: urban Lima 1,381 and rural Cañete 552; follow-ups 2009 and 2015–16; blood from 755 urban participants (54.7%).",
+    "origin": [
+      "Peru"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Urban Lima and rural Cañete Province. Fasting blood in the urban site only; APOE genotyping in some centres (profile does not list which).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Peruvian older adults, urban and rural; ethnicity not reported.",
+    "percent_women": 61.2,
+    "percent_women_source": "(888 + 295) / 1,933 women (Prina 2017 Table 1; calculated) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-puerto-rico",
+    "name": "10/66 Puerto Rico",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Puerto Rico",
+    "year": 2007,
+    "data_types": [
+      "Blood",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 2009,
+    "n_note": "2,009 at baseline 2007–10 (Bayamón, urban); follow-ups 2012–13 and 2015–16; 1,584 (78.8%) gave blood.",
+    "origin": [
+      "Puerto Rico"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Bayamón (urban). Fasting blood (collection funded by Pfizer) with haematology/biochemistry; APOE genotyping in some centres (profile does not list which). ADSP sequence data for some samples via NIAGADS/dbGaP.",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Puerto Rican (Caribbean Hispanic) older adults; ethnicity not reported.",
+    "percent_women": 67.3,
+    "percent_women_source": "1,347 / 2,009 women, 67.3% (Prina 2017, Table 1) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
+    "curated_by": "Kahina Baouche"
+  },
+  {
+    "id": "1066-venezuela",
+    "name": "10/66 Venezuela",
+    "full_name": "10/66 Dementia Research Group Population-Based Cohort Study - Venezuela",
+    "year": 2005,
+    "data_types": [
+      "Blood",
+      "Cognitive",
+      "Clinical",
+      "Lifestyle"
+    ],
+    "access": "partial",
+    "n_subjects": 1965,
+    "n_note": "1,965 at baseline 2005–06 (Caracas, urban); follow-ups 2009–10 and 2015–16; 1,284 (65.3%) gave blood.",
+    "origin": [
+      "Venezuela"
+    ],
+    "doi": "10.1093/ije/dyw056",
+    "url": "https://1066.alzint.org/",
+    "notes": "One-phase door-to-door survey of all residents ≥65 in a defined catchment area; same protocol across 10/66 sites: CSI-D, CERAD 10-word list, GMS-AGECAT, NEUROEX neurological exam, WHODAS 2.0, informant interview (NPI-Q), risk factors and lifestyle; 10/66 and DSM-IV dementia diagnoses. Caracas (urban). Fasting blood with haematology/biochemistry; APOE genotyping in some centres (profile does not list which).",
+    "access_level": "Application-based (Easy)",
+    "data_request_link": "https://1066.alzint.org/1066_public_archive_baseline.php",
+    "datasheet_link": "https://1066.alzint.org/tempdocrep01/release2_0_codebook.pdf",
+    "access_requirements": "Open-access archive on application: email the 10/66 Manuscript Submission Form and a brief CV to dementiaresearchgroup1066@kcl.ac.uk. An oversight committee of 10/66 PIs plus independent members decides within 30 days ('consent will not be unreasonably withheld'); a Data Agreement Form is signed for each proposal; local investigators may withdraw their local dataset. No fees stated.",
+    "design": "longitudinal",
+    "data_level": [
+      "processed"
+    ],
+    "life_stage": [
+      "late life"
+    ],
+    "age_range_at_entry": "≥65",
+    "mean_age_baseline": null,
+    "access_difficulty": "moderate",
+    "ethnic_diversity": "High",
+    "ethnic_diversity_note": "Venezuelan older adults; ethnicity not reported.",
+    "percent_women": 63.5,
+    "percent_women_source": "1,226 / 1,965 women, 63.5% (Prina 2017, Table 1) — https://doi.org/10.1093/ije/dyw056",
+    "womens_health": "Women's reproductive history (menarche, menopause, parity) collected at every wave (10/66 cohort profile).",
+    "curation_status": "To be further verified",
+    "curated_on": "2026-12-08",
     "curated_by": "Kahina Baouche"
   }
 ]
