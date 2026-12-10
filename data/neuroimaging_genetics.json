@@ -1256,7 +1256,8 @@
       "Blood",
       "Genetics",
       "Cognitive",
-      "Clinical"
+      "Clinical",
+      "Lifestyle"
     ],
     "access": "restricted",
     "n_subjects": 1200,
@@ -1292,7 +1293,7 @@
     "percent_women_source": null,
     "womens_health": "unknown",
     "curation_status": "Verified",
-    "curated_on": "2026-11-10",
+    "curated_on": "2026-12-10",
     "curated_by": "Kahina Baouche"
   },
   {
